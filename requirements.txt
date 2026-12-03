@@ -1,0 +1,8 @@
+gradio>=4.44.0
+git+https://github.com/openai/whisper.git
+torch>=2.1.1
+transformers>=4.39.0
+ffmpeg-python
+langdetect
+scikit-learn
+numpy
